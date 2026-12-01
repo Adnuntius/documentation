@@ -9,6 +9,7 @@
   * [Navigating the Interface](new-user-interface/navigating-the-interface.md)
   * [Working with Lists and Detail Pages](new-user-interface/lists-and-detail-pages.md)
   * [Your Settings and Appearance](new-user-interface/settings-and-appearance.md)
+  * [Setting Up an Advertiser](new-user-interface/setting-up-an-advertiser.md)
 
 ## Adnuntius Advertising
 

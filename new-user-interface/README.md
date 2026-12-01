@@ -49,3 +49,7 @@ On a phone or a narrow window the sidebar is hidden. Use the menu button at the 
 {% content-ref url="settings-and-appearance.md" %}
 [settings-and-appearance.md](settings-and-appearance.md)
 {% endcontent-ref %}
+
+{% content-ref url="setting-up-an-advertiser.md" %}
+[setting-up-an-advertiser.md](setting-up-an-advertiser.md)
+{% endcontent-ref %}
