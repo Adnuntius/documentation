@@ -50,6 +50,28 @@ On a phone or a narrow window the sidebar is hidden. Use the menu button at the 
 [settings-and-appearance.md](settings-and-appearance.md)
 {% endcontent-ref %}
 
-{% content-ref url="setting-up-an-advertiser.md" %}
-[setting-up-an-advertiser.md](setting-up-an-advertiser.md)
+{% content-ref url="dashboards.md" %}
+[dashboards.md](dashboards.md)
+{% endcontent-ref %}
+
+## The Modules
+
+{% content-ref url="advertising/" %}
+[advertising](advertising/)
+{% endcontent-ref %}
+
+{% content-ref url="publishing/" %}
+[publishing](publishing/)
+{% endcontent-ref %}
+
+{% content-ref url="reports/" %}
+[reports](reports/)
+{% endcontent-ref %}
+
+{% content-ref url="political/" %}
+[political](political/)
+{% endcontent-ref %}
+
+{% content-ref url="admin/" %}
+[admin](admin/)
 {% endcontent-ref %}

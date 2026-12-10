@@ -12,72 +12,17 @@ The new interface is divided into **modules**. Each module has its own menu in t
 
 You only see the modules your network has enabled and your roles allow. If a module you expect is missing, ask an administrator in your organisation to check your roles.
 
-## Advertising
+## The Modules
 
-Everything for booking and running campaigns.
+| Module                               | What it is for                                                          |
+| ------------------------------------ | ----------------------------------------------------------------------- |
+| [Advertising](advertising/README.md) | Booking and running campaigns: advertisers, orders, line items and creatives. |
+| [Publishing](publishing/README.md)   | Managing your inventory: publishers, sites and ad units.                |
+| [Reports](reports/README.md)         | Reports run from templates, on demand or on a schedule.                 |
+| [Political](political/README.md)     | Elections, political entities and political campaigns.                  |
+| [Admin](admin/README.md)             | Settings for your network, and the users, teams and roles who use it.   |
 
-| Menu item     | What you find there                                                                                              |
-| ------------- | ---------------------------------------------------------------------------------------------------------------- |
-| Home          | An overview of your campaigns: your bookmarked line items, line items that need attention, and statistics.       |
-| Advertisers   | The advertisers you run campaigns for.                                                                           |
-| Orders        | Orders, which group the line items for an advertiser.                                                            |
-| Line Items    | Line items, with their budgets, objectives, targeting and delivery.                                              |
-| Creatives     | The ads themselves. Upload several creatives at once from here.                                                  |
-| Quick Reports | Statistics for your campaigns, grouped and filtered the way you choose.                                          |
-
-Networks with a product feed also have **Retail products** in this menu.
-
-## Publishing
-
-Everything for managing your inventory.
-
-| Menu item     | What you find there                                                 |
-| ------------- | ------------------------------------------------------------------- |
-| Home          | How your inventory is doing, with recently created sites and ad units. |
-| Publishers    | Your publishers, called earnings accounts in the Admin interface.  |
-| Sites         | The sites that belong to each publisher.                            |
-| Ad units      | The placements on your sites where ads are shown.                   |
-| Site groups   | Groups of sites that can be targeted together.                      |
-| Quick Reports | Statistics for your inventory.                                      |
-
-Marketplace networks have **Blocklists** and **Rulesets** under a **Rules** heading instead of Site groups.
-
-## Reports
-
-Reports that are run from templates, on demand or on a schedule.
-
-| Menu item      | What you find there                                           |
-| -------------- | ------------------------------------------------------------- |
-| Report history | Reports that have been run, ready to open or download.        |
-| Schedules      | Reports that are sent automatically on a schedule.            |
-| Templates      | The templates that decide what a report contains.             |
-| Translations   | Your own wording for the labels in reports.                   |
-
-For quick, ad hoc statistics, use **Quick Reports** in the Advertising or Publishing module instead.
-
-## Political
-
-Available on networks that run political advertising. It holds **Elections**, **Political entities** (the organisations behind political ads), **Political campaigns** and the **Users** who work with them. See [Political ads](../political-ads/political-advertising.md) for how political advertising works.
-
-## Admin
-
-Settings for your network and the people who use it.
-
-| Menu item                | What you find there                                              |
-| ------------------------ | ---------------------------------------------------------------- |
-| Layouts                  | The layouts that creatives are built from.                       |
-| Custom events            | Your own events to count alongside impressions and clicks.       |
-| Tiers                    | Tiers that prioritise delivery of some line items above others.  |
-| Data exports             | Exports of your data to a data warehouse or similar.             |
-| Email templates          | The emails Adnuntius sends on your behalf.                       |
-| Email translations       | Your own wording for those emails.                               |
-| Products                 | Products that make self-service ad buying simpler.               |
-| Network settings         | Settings that apply to your whole network.                       |
-| Teams                    | Teams, which decide what each user can see.                      |
-| Team groups              | Groups of teams.                                                 |
-| Users                    | The people who can sign in to your network.                      |
-| Roles                    | What each user is allowed to do.                                 |
-| Notification preferences | Which notifications are sent, and to whom.                       |
+Each module's page lists the items in its menu.
 
 ## Coming from the Admin Interface
 

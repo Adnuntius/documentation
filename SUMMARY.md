@@ -9,7 +9,13 @@
   * [Navigating the Interface](new-user-interface/navigating-the-interface.md)
   * [Working with Lists and Detail Pages](new-user-interface/lists-and-detail-pages.md)
   * [Your Settings and Appearance](new-user-interface/settings-and-appearance.md)
-  * [Setting Up an Advertiser](new-user-interface/setting-up-an-advertiser.md)
+  * [Dashboards](new-user-interface/dashboards.md)
+  * [Advertising](new-user-interface/advertising/README.md)
+    * [Setting Up an Advertiser](new-user-interface/advertising/setting-up-an-advertiser.md)
+  * [Publishing](new-user-interface/publishing/README.md)
+  * [Reports](new-user-interface/reports/README.md)
+  * [Political](new-user-interface/political/README.md)
+  * [Admin](new-user-interface/admin/README.md)
 
 ## Adnuntius Advertising
 
